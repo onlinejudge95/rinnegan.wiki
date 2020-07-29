@@ -58,3 +58,8 @@ List of some typeface families worth considering which fulfills our brand primar
 * [Montserrat Alternates](https://fonts.google.com/specimen/Montserrat+Alternates?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
 * [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
 * [Barlow](https://fonts.google.com/specimen/Barlow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
+
+**Tomorrow** typeface family is Designed by Tony de Marco, Monica Rizzolli and it consists of 18 styles which is great.
+one thing i want to point out is that this typeface is lacking in **sensation** feeling so we will explore its styles now.
+
+
