@@ -51,5 +51,10 @@ Here are elements,
 We have listed out all the elements we think are necessary. now, we have to find typeface which suits best for these elements.
 as **Rinnegan** extracts and analyzes information from data and it's done by **modern machine**, going ith **Sans Serif** typeface is a good choice. We have to choose a family of Typeface which signifies organic flow (because of **sentiments**).
 
-> Some boundations are to be considered while choosing type face family as it should free for public use. I'll only be using [Google Fonts](https://fonts.google.com/).
+> Some factors are to be considered while choosing a typeface family as it should free for public use. I'll only be using [Google Fonts](https://fonts.google.com/).
 
+List of some typeface families worth considering which fulfills our brand primary goals.
+* [**Tomorrow**](https://fonts.google.com/specimen/Tomorrow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18) 
+* [Montserrat Alternates](https://fonts.google.com/specimen/Montserrat+Alternates?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
+* [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
+* [Barlow](https://fonts.google.com/specimen/Barlow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
