@@ -55,6 +55,7 @@ as **Rinnegan** extracts and analyzes information from data and it's done by **m
 
 List of some typeface families worth considering which fulfills our brand primary goals.
 * [**Tomorrow**](https://fonts.google.com/specimen/Tomorrow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18) 
+![Tomorrow typeface](https://drive.google.com/file/d/1GYMoXMXjX1pw484sDioazd_oZRyfJEtC/view?usp=sharing)
 * [Montserrat Alternates](https://fonts.google.com/specimen/Montserrat+Alternates?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
 * [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
 * [Barlow](https://fonts.google.com/specimen/Barlow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
