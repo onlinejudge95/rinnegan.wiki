@@ -35,7 +35,7 @@ In short, **Rinnegan** service will analyze the sentiments of a group of people 
 
 # Product History
 
-While enjoying a fine evening and having a random conversation with his room-mate about imaginary situations Mayank realized that thought of his room-mate and he differs so much. On another evening, Mayank thought what if he can figure what people think about something but instead asking every person about their views on some topic/idea/situation which is a tedious task, Mayank being a techie and lazy person, starts wondering what if he can make the machine do this type of task for him, BUT instead of asking every individual machine will read their social wall and their views. **WHY?**. because in today's age most individuals like to post their thoughts on social media. so, this is where '**Analysis of sentiments**' as a **Service** (**Rinnegan**) is born.
+While enjoying a fine evening and having a conversation with his room-mate about random situations Mayank realized that their perspective is so different about various things. On another evening, Mayank thought if he can figure out what people think about something without asking every person about their views on it which in itself is a tedious task so Mayank being a techie and a lazy person, starts wondering what if he can make the machine do this type of task for him. BUT instead of asking every individual, the machine will read their social wall and their views. **WHY?**. because in today's age most individuals like to post their thoughts on social media. so, this is where '**Analysis of sentiments**' as a **Service** (**Rinnegan**) is born.
 
 # Type Exploration
  
