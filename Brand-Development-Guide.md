@@ -1,4 +1,5 @@
-# Brand development Guide
+# Rinnegan 
+## Brand development Guide
 it is the process of creating and strengthening your professional services brand. The Ultimate Small Business Branding Guide. It's the underlying plan for how your brand communicates with its customers. Without a brand strategy, you're making wild guesses and assumptions which lead to brand inconsistencies. Your brand strategy gives your business a spine to build it's branding efforts around.
 
 This Guide will help you visualize the brand and make the correct decision as you expand your services. it's a handy guide that will let you explore the possibilities and capabilities of your service/product.
@@ -26,8 +27,12 @@ Let's get started
 
 # Product
 
-in short, This service will analyze the sentiments of a group of people for any keyword in a given timeframe from a limited set of platforms.
+in short, **Rinnegan** service will analyze the sentiments of a group of people for any keyword in a given timeframe from a limited set of platforms.
+
+**Rinnegan** is sentiments as a service for an end-user. In today's world where Sensationalism is at an all-time peak, it's really important for a user to know what a collective group of people think about a particular item/idea.
+
+**Rinnegan** tries to bridge the _gap_ by providing a solution where a user can come and search for a sentiment of a keyword, in a given timeframe from a limited set of platforms.
 
 # Product History
 
-while enjoying the fine evening and having a random conversation with his room-mate about random imaginary situation Mayank realized that thought of his room-mate and his differs so much. on another evening, Mayank thought what if he can figure what people think about something but instead asking every person about their views on some topic/idea/situation is a tedious task, Mayank being a techie and lazy, starts wandering what if he can make the machine do this type of task for him, BUT instead of asking every individual what if the machine can read their social wall and their views. **WHY?**. because in today's age most individuals like to post their thoughts on social media. so, this is where '**Analysis of sentiments**' as a **Service** is born.
+while enjoying the fine evening and having a random conversation with his room-mate about random imaginary situation Mayank realized that thought of his room-mate and his differs so much. on another evening, Mayank thought what if he can figure what people think about something but instead asking every person about their views on some topic/idea/situation is a tedious task, Mayank being a techie and lazy, starts wandering what if he can make the machine do this type of task for him, BUT instead of asking every individual what if the machine can read their social wall and their views. **WHY?**. because in today's age most individuals like to post their thoughts on social media. so, this is where '**Analysis of sentiments**' as a **Service** (**Rinnegan**) is born.
