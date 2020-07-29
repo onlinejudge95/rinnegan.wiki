@@ -12,7 +12,7 @@ Let's get started
 # Contents
 1. [Product](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product)
 1. [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
-1. Type exploration
+1. [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
 1. Logotype Development
 1. Logotype
 1. Color Palette
@@ -36,3 +36,17 @@ in short, **Rinnegan** service will analyze the sentiments of a group of people 
 # Product History
 
 While enjoying the fine evening and having a random conversation with his room-mate about imaginary situations Mayank realized that thought of his room-mate and his differs so much. on another evening, Mayank thought what if he can figure what people think about something but instead asking every person about their views on some topic/idea/situation is a tedious task, Mayank being a techie and lazy, starts wandering what if he can make the machine do this type of task for him, BUT instead of asking every individual what if the machine can read their social wall and their views. **WHY?**. because in today's age most individuals like to post their thoughts on social media. so, this is where '**Analysis of sentiments**' as a **Service** (**Rinnegan**) is born.
+
+# Type Exploration
+ 
+Deciding the typeface for your product is not an easy task. First, we have to identify the key elements of our products which we _unintentionally_ want to convey. For identifying these elements we will refer to **Product** and **Product History** section, and list out _all the elements_ we think are important.
+
+Here are elements,
+
+* sentiments
+* timeframe
+* bridge
+* modern
+* machine
+
+We have listed out all the elements we think are necessary. now, we have to find typeface which suits best for these elements.
