@@ -2,7 +2,7 @@
   * [Brand Development Guide](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide)
     * [Product](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product)
     * [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
-    * Type exploration
+    * [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
     * Logotype Development
     * Logotype
     * Color Palette
