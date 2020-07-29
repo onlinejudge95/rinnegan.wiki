@@ -9,8 +9,8 @@ Let's get started
 
 
 # Contents
-1. [Product](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/_edit#product)
-1. [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/_edit#product-history)
+1. [Product](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product)
+1. [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
 1. Type exploration
 1. Logotype Development
 1. Logotype
