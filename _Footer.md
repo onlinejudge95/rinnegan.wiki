@@ -1,1 +1,1 @@
-&copy; Author [Kashaf Ahmed](https://github.com/kashaf12)
+&copy; Author [Kashaf Ahmed](https://github.com/kashaf12) , [Mayank Pathak](https://github.com/onlinejudge95)
