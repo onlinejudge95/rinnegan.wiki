@@ -55,10 +55,20 @@ as **Rinnegan** extracts and analyzes information from data and it's done by **m
 
 List of some typeface families worth considering which fulfills our brand primary goals.
 * [**Tomorrow**](https://fonts.google.com/specimen/Tomorrow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18) 
-![Tomorrow typeface](https://drive.google.com/file/d/1GYMoXMXjX1pw484sDioazd_oZRyfJEtC/view?usp=sharing)
+
+![Tomorrow typeface](https://i.ibb.co/mv35bqw/Screenshot-from-2020-07-29-22-05-42.png)
+
 * [Montserrat Alternates](https://fonts.google.com/specimen/Montserrat+Alternates?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
+
+![Montserrat alternates](https://i.ibb.co/gg9z5XM/Screenshot-from-2020-07-29-22-08-26.png)
+
 * [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
+
+![Barlow Semi Condensed](https://i.ibb.co/pJZn11n/barlo-semi.png)
+
 * [Barlow](https://fonts.google.com/specimen/Barlow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
+
+![Barlow](https://i.ibb.co/VBc0ncL/barlo.png)
 
 **Tomorrow** typeface family is Designed by Tony de Marco, Monica Rizzolli and it consists of 18 styles which is great.
 one thing I want to point out is that this typeface is lacking in **sensation** feeling so we will explore its styles now.
