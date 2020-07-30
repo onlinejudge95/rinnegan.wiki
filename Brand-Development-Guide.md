@@ -93,7 +93,7 @@ Let's reconsider our goals, we want a font that can show our brand **reliability
 
 Semi-bold italic tomorrow font is the only font that fulfills our goals.
 
-> It's subjective in nature.
+> It's subjective.
 
 # Logotype Development
 
@@ -105,6 +105,6 @@ In this section, we will play with the nature of the selected font by changing i
 
 # Logotype
 
-The primary goal of any LogoType is readability.
+The primary goal of any LogoType is readability. so, we will present our selected logo in different formats.
 
-![LogoType](https://i.ibb.co/mc3cVJr/logotype.png)
+![LogoType](https://i.ibb.co/9gkVp4X/logotypes.png)
