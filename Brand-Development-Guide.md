@@ -82,7 +82,7 @@ Now, it's time to explore the above styles for finding the correct **sensation**
  
 > One thing, sensation feeling is something that cannot be expressed solely with typeface so we also need colors. we look about this in the next phase.
 
-Let's reconsider our goals, we want a font that can show our brand **reliability**, **machine**, **modern**, and **analytics** nature. For reliability, we will consider fonts that have __weight__ in them. For machine, Tomorrow family already has __machine__ aesthetic. for modern, it's already __sans-serif__ and for analytics, we will consider __italic__ nature because it shows **progress**. so, our final candidate will be **medium** and **semi-bold** italic font. 
+Let's reconsider our goals, we want a font that can show our brand **reliability**, **machine**, **modern**, and **analytics** nature. For reliability, we will consider fonts that have __weight__ in them. For machine, Tomorrow family already has __machine__ aesthetic. for modern, it's already __sans-serif__ and for analytics, we will consider __italic__ nature because it shows **progress**. so, our final candidate will be **semi-bold** and **medium** italic font respectively. 
 
 ![Tomorrow medium and semi-bold italic font](https://i.ibb.co/Km681DQ/semiandmediumitalic.png)
 
