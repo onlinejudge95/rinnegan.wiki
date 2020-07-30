@@ -5,7 +5,7 @@
     * [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
     * [Logotype Development](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype-development)
     * [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
-    * Color Palette
+    * [Color Palette](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-palette)
     * B/w Mark
     * Color Mark
     * Secondary Mark
