@@ -71,7 +71,7 @@ List of some typeface families worth considering which fulfills our brand primar
 
 ![Barlow](https://i.ibb.co/VBc0ncL/barlo.png)
 
-##Typographic forms
+## Typographic forms
 
 **Tomorrow** typeface family is Designed by Tony de Marco, Monica Rizzolli and it consists of 18 styles which is great.
 one thing I want to point out is that this typeface is lacking in **sensation** feeling so we will explore its styles now.
