@@ -94,4 +94,8 @@ Semi-bold italic tomorrow font is the only font that fulfills our goals.
 
 # Logotype Development
 
-In this section, we will play with nature of selected font by changing it's anatomy.
+In this section, we will play with the nature of the selected font by changing its anatomy.
+
+![Exploration](https://i.ibb.co/k8HWm7H/exploration.png)
+
+> hen your brand name is big, going ith simple style is recommended.
