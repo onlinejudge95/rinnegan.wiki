@@ -13,7 +13,7 @@ Let's get started
 1. [Product](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product)
 1. [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
 1. [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
-1. Logotype Development
+1. [Logotype Development](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype-development)
 1. Logotype
 1. Color Palette
 1. B/w Mark
@@ -88,7 +88,8 @@ Let's reconsider our goals, we want a font that can show our brand **reliability
 
 > I have put space between individual characters for better visualization.
 
-Semi-bold italic tomorrow font is the only font which fulfills our goals.
+Semi-bold italic tomorrow font is the only font that fulfills our goals.
 
 > It's subjective in nature.
 
+# Logotype Development
