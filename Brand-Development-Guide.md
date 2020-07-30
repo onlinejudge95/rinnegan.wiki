@@ -1,5 +1,3 @@
-# Rinnegan 
-
 ![LOGO](https://i.ibb.co/mc3cVJr/logotype.png)
 
 ## Brand development Guide
