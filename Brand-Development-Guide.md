@@ -29,7 +29,7 @@ Let's get started
 
 In short, **Rinnegan** service will analyze the sentiments of a group of people for any keyword in a given timeframe from a limited set of platforms.
 
-**Rinnegan** is sentiments as a service for an end-user. In today's world where **Sensationalism** is at an all-time peak, it's really important for a user to know what a collective group of people think about a particular item/idea.
+**Rinnegan** is sentiments as a service for an end-user. In today's world where **Sensationalism** is at an all-time peak, a user needs to know what a collective group of people think about a particular item/idea.
 
 **Rinnegan** tries to bridge the _gap_ by providing a solution where a user can come and search for a sentiment of a keyword, in a given timeframe from a limited set of platforms.
 
@@ -82,6 +82,8 @@ Now, it's time to explore the above styles for finding the correct **sensation**
  
 > One thing, sensation feeling is something that cannot be expressed solely with typeface so we also need colors. we look about this in the next phase.
 
-Let's reconsider our goals, we want a font that can show our brand **reliability**, **machine**, **modern**, and **analytics** nature. For reliability, we will consider fonts that have __weight__ in them. For machine, Tomorrow family already have __machine__ aesthetic. for modern, it's already __sans-serif__ and for analytics, we will consider __italic__ nature because it shows **progress**. so, our final candidate will be **medium** and **semi-bold** italic font. 
+Let's reconsider our goals, we want a font that can show our brand **reliability**, **machine**, **modern**, and **analytics** nature. For reliability, we will consider fonts that have __weight__ in them. For machine, Tomorrow family already has __machine__ aesthetic. for modern, it's already __sans-serif__ and for analytics, we will consider __italic__ nature because it shows **progress**. so, our final candidate will be **medium** and **semi-bold** italic font. 
 
 ![Tomorrow medium and semi-bold italic font](https://i.ibb.co/Km681DQ/semiandmediumitalic.png)
+
+> I have put space between individual characters for better visualization.
