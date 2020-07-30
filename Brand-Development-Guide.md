@@ -18,7 +18,7 @@ Let's get started
 1. [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
 1. [Logotype Development](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype-development)
 1. [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
-1. Color Palette
+1. [Color Palette](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-palette)
 1. B/w Mark
 1. Color Mark
 1. Secondary Mark
@@ -101,10 +101,21 @@ In this section, we will play with the nature of the selected font by changing i
 
 ![Exploration](https://i.ibb.co/k8HWm7H/exploration.png)
 
-> When your brand name is big, going with a simple style is recommended.
+> When your service name is big, going with a simple style is recommended.
 
 # Logotype
 
 The primary goal of any LogoType is readability. so, we will present our selected logo in different formats.
 
 ![LogoType](https://i.ibb.co/9gkVp4X/logotypes.png)
+
+# Color Palette
+
+They say first impressions count. This is especially true when it comes to your brand since your brand color is likely to be the first thing customers see. Colors elicit emotions and feelings, plus they convey certain information. This enables customers to form an initial impression without even knowing what your product is about. Put simply, brand colors are powerful in helping customers decide whether or not they want to engage.
+
+**Brand Goals** 
+
+* Information
+* Reliable
+* Serious
+* Positive
