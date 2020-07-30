@@ -75,3 +75,13 @@ List of some typeface families worth considering which fulfills our brand primar
 
 **Tomorrow** typeface family is Designed by Tony de Marco, Monica Rizzolli and it consists of 18 styles which is great.
 one thing I want to point out is that this typeface is lacking in **sensation** feeling so we will explore its styles now.
+
+![Tomorrow Typeface Style](https://i.ibb.co/Xb5nFCK/typefacestyle.png)
+
+Now, it's time to explore the above styles for finding the correct **sensation** feeling we want.
+ 
+> One thing, sensation feeling is something that cannot be expressed solely with typeface so we also need colors. we look about this in the next phase.
+
+Let's reconsider our goals, we want a font that can show our brand **reliability**, **machine**, **modern**, and **analytics** nature. For reliability, we will consider fonts that have __weight__ in them. For machine, Tomorrow family already have __machine__ aesthetic. for modern, it's already __sans-serif__ and for analytics, we will consider __italic__ nature because it shows **progress**. so, our final candidate will be **medium** and **semi-bold** italic font. 
+
+![Tomorrow medium and semi-bold italic font](https://i.ibb.co/Km681DQ/semiandmediumitalic.png)
