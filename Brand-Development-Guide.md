@@ -93,3 +93,5 @@ Semi-bold italic tomorrow font is the only font that fulfills our goals.
 > It's subjective in nature.
 
 # Logotype Development
+
+In this section, we will play with nature of selected font by changing it's anatomy.
