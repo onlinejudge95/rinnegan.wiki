@@ -38,7 +38,8 @@ In short, **Rinnegan** service will analyze the sentiments of a group of people 
 While enjoying a fine evening and having a conversation with his room-mate about random situations Mayank realized that their perspective is so different about various things. On another evening, Mayank thought if he can figure out what people think about something without asking every person about their views on it which in itself is a tedious task so Mayank being a techie and a lazy person, starts wondering what if he can make the machine do this type of task for him. BUT instead of asking every individual, the machine will read their social wall and their views. **WHY?**. because in today's age most individuals like to post their thoughts on social media. so, this is where '**Analysis of sentiments**' as a **Service** (**Rinnegan**) is born.
 
 # Type Exploration
- 
+
+## Typeface Skeletons 
 Deciding the typeface for your product is not an easy task. First, we have to identify the key elements of our products which we _unintentionally_ want to convey. For identifying these elements we will refer to **Product** and **Product History** section, and list out _all the elements_ we think are important.
 
 Here are elements,
