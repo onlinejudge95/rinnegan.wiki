@@ -87,3 +87,8 @@ Let's reconsider our goals, we want a font that can show our brand **reliability
 ![Tomorrow medium and semi-bold italic font](https://i.ibb.co/Km681DQ/semiandmediumitalic.png)
 
 > I have put space between individual characters for better visualization.
+
+Semi-bold italic tomorrow font is the only font which fulfills our goals.
+
+> It's subjective in nature.
+
