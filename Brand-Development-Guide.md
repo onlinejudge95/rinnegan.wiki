@@ -17,7 +17,7 @@ Let's get started
 1. [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
 1. [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
 1. [Logotype Development](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype-development)
-1. Logotype
+1. [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
 1. Color Palette
 1. B/w Mark
 1. Color Mark
@@ -103,6 +103,8 @@ In this section, we will play with the nature of the selected font by changing i
 
 > When your brand name is big, going with a simple style is recommended.
 
-Primary goal of any LogoType is readability.
+# Logotype
+
+The primary goal of any LogoType is readability.
 
 ![LogoType](https://i.ibb.co/mc3cVJr/logotype.png)
