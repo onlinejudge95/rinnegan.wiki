@@ -98,4 +98,4 @@ In this section, we will play with the nature of the selected font by changing i
 
 ![Exploration](https://i.ibb.co/k8HWm7H/exploration.png)
 
-> hen your brand name is big, going ith simple style is recommended.
+> When your brand name is big, going with a simple style is recommended.
