@@ -4,7 +4,7 @@
     * [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
     * [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
     * [Logotype Development](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype-development)
-    * Logotype
+    * [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
     * Color Palette
     * B/w Mark
     * Color Mark
