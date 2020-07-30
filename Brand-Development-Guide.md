@@ -1,4 +1,7 @@
 # Rinnegan 
+
+![LOGO](https://i.ibb.co/mc3cVJr/logotype.png)
+
 ## Brand development Guide
 It is a process of creating and strengthening your professional services brand. The Ultimate Small Business Branding Guide. It's the underlying plan of how your brand communicates with its customers. Without a brand strategy, you're making wild guesses and assumptions which lead to brand inconsistencies. Your brand strategy gives your business a spine to build it's branding efforts around.
 
@@ -100,4 +103,6 @@ In this section, we will play with the nature of the selected font by changing i
 
 > When your brand name is big, going with a simple style is recommended.
 
-In this section, we start exploring possibilities and let our imagination guide us. There's no right or wrong way of doing this.
+Primary goal of any LogoType is readability.
+
+![LogoType](https://i.ibb.co/mc3cVJr/logotype.png)
