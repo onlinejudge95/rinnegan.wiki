@@ -14,9 +14,12 @@ Let's get started
 1. [Product](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product)
 1. [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
 1. [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
+    1. [Typeface Skeletons](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#typeface-skeletons)
+    1. [Typographic forms](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#typographic-forms)
 1. [Logotype Development](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype-development)
 1. [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
 1. [Color Palette](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-palette)
+    1. [Moodboards](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#moodboards)
 1. B/w Mark
 1. Color Mark
 1. Secondary Mark
@@ -122,6 +125,8 @@ Deciding a color palette for your brand is not an easy task.  we are using mood 
 
 we will be creating mood boards for light and strong feelings by filtering images and gradients by the above factor.
 
-### Light moodboard
+## Moodboards
+
+### Light Moodboard
 
 ![Lightmood](https://i.ibb.co/GQtGjv1/lightmood.png)
