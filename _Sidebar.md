@@ -3,13 +3,15 @@
     * [Product](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product)
     * [Product History](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#product-history)
     * [Type Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#type-exploration)
+      * [Typeface Skeletons](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#typeface-skeletons)
+      * [Typographic forms](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#typographic-forms)
     * [Logotype Development](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype-development)
     * [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
     * [Color Palette](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-palette)
+       * [Moodboards](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#moodboards)
     * B/w Mark
     * Color Mark
     * Secondary Mark
     * Image Style
     * Modular System
     * Brand Applications
-    
