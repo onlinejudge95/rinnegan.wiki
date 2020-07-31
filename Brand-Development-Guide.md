@@ -111,9 +111,17 @@ The primary goal of any LogoType is readability. so, we will present our selecte
 
 They say first impressions count. This is especially true when it comes to your brand since your brand color is likely to be the first thing customers see. Colors elicit emotions and feelings, plus they convey certain information. This enables customers to form an initial impression without even knowing what your product is about. Put simply, brand colors are powerful in helping customers decide whether or not they want to engage.
 
-**Brand Goals** 
+Deciding a color palette for your brand is not an easy task.  we are using mood boards for this task.
 
-* Information
+**Adjectives** 
+
+* Intelligent
 * Reliable
 * Serious
 * Positive
+
+we will be creating mood boards for light and strong feelings by filtering images and gradients by the above factor.
+
+### Light moodboard
+
+![Lightmood](https://i.ibb.co/GQtGjv1/lightmood.png)
