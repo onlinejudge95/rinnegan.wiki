@@ -131,6 +131,31 @@ A mood board is a type of visual presentation or a collage consisting of images,
 
 ![Lightmood](https://i.ibb.co/GQtGjv1/lightmood.png)
 
+**Light palette**
+
+![Light Blue Palette](https://i.ibb.co/NKHMD4N/lightbluepalette.png)
+
+**Dark palette**
+
+![Dark Blue palette](https://i.ibb.co/WsszFn0/darkbluepalette.png)
+
 ![Orange Moodboard](https://i.ibb.co/Kh1dh8q/orangemoodboard.png)
 
+**Light palette**
+
+![Light Orange Palette](https://i.ibb.co/xDt4gnn/g1162.png)
+
+**Dark palette**
+
+![Dark Orange palette](https://i.ibb.co/yFTRDMJ/g1170.png)
+
 ![purple moodboard](https://i.ibb.co/F557bk7/purplemoodboard.png)
+
+**Light palette**
+
+![Light Purple Palette](https://i.ibb.co/QmmhB57/g1191.png)
+
+**Dark palette**
+
+![Dark Purple palette](https://i.ibb.co/3CqqWgB/g1198.png)
+
