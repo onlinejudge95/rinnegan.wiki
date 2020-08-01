@@ -129,8 +129,6 @@ we will be creating mood boards for light and strong feelings by filtering image
 
 A mood board is a type of visual presentation or a collage consisting of images, text, and samples of objects in a composition. It can be based upon a set topic or can be any material chosen at random. A mood board can be used to convey a general idea or feeling about a particular topic.
 
-**Light Moodboard**
-
 ![Lightmood](https://i.ibb.co/GQtGjv1/lightmood.png)
 
-**Strong Moodboard**
+![Orange Moodboard](https://i.ibb.co/Kh1dh8q/orangemoodboard.png)
