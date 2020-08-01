@@ -132,3 +132,5 @@ A mood board is a type of visual presentation or a collage consisting of images,
 ![Lightmood](https://i.ibb.co/GQtGjv1/lightmood.png)
 
 ![Orange Moodboard](https://i.ibb.co/Kh1dh8q/orangemoodboard.png)
+
+![purple moodboard](https://i.ibb.co/F557bk7/purplemoodboard.png)
