@@ -163,6 +163,8 @@ A mood board is a type of visual presentation or a collage consisting of images,
 
 ![rinnegan in color palette](https://i.ibb.co/0QZRFNf/colorpalette.png)
 
-we have decided our color palette and applied it on our Logotype, no it's time to start exploring Icon for rinnegan.
+we have decided our color palette and applied it to our Logotype, no it's time to start exploring Icon for rinnegan.
 
 # B/w Mark
+
+The logo design process is a combination of investigation, strategic thinking, and design excellence. enough of the talk, we are already behind the time schedule so let's get started.
