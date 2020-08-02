@@ -159,3 +159,6 @@ A mood board is a type of visual presentation or a collage consisting of images,
 
 ![Dark Purple palette](https://i.ibb.co/3CqqWgB/g1198.png)
 
+**Rinnegan**
+
+![rinnegan in color palette](https://i.ibb.co/0QZRFNf/colorpalette.png)
