@@ -178,8 +178,8 @@ Rinnegan is a product that analysis sentiments by collecting data from a differe
 
 **Target Market**
 
-The type of person who we intent will be using our service is going to be males, aged 25-45 who are often going to be entrepreneurs and business-oriented. A decent amount of money can charge for our premium service, so the people who will be using our services will be of the middle statuses in society for the most part.
+The type of person who we intent will be using our service is going to be **males, aged 25-45 who are often going to be entrepreneurs and business-oriented**. A decent amount of money can charge for our premium service, so the people who will be using our services will be of the **middle statuses in society** for the most part.
 
 **Brand Message**
 
-The brand message of **Rinnegan** product is a combination of being new entry within the domain sector, reliable, trustworthy, and somewhat elitist. we want to be taken seriously and to stand apart from the rest in all the right ways. 
+The brand message of **Rinnegan** product is a combination of being new entry within the domain sector, **reliable, trustworthy, and somewhat elitist**. **we want to be taken seriously and to stand apart from the rest in all the right ways**. 
