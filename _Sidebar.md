@@ -9,7 +9,7 @@
     * [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
     * [Color Palette](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-palette)
        * [Moodboards](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#moodboards)
-    * B/w Mark
+    * [B/w Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-mark)
     * Color Mark
     * Secondary Mark
     * Image Style
