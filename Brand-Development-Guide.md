@@ -163,7 +163,7 @@ A mood board is a type of visual presentation or a collage consisting of images,
 
 ![rinnegan in color palette](https://i.ibb.co/0QZRFNf/colorpalette.png)
 
-we have decided our color palette and applied it to our Logotype, no it's time to start exploring Icon for rinnegan.
+we have decided our color palette and applied it to our Logotype, no it's time to start exploring Icon for __Rinnegan__.
 
 # B/w Mark
 
@@ -171,4 +171,4 @@ The logo design process is a combination of investigation, strategic thinking, a
 
 **Objective**
 
-Rinnegan is a product which analysis sentiments by collecting data from different number of platforms. so it requires a logo that represents its intentions. it needs to reflect the product message and carry ith that a degree of professionalism and formality. The logo needs to be simple yet memorable and it needs to stand the test of time within the sector. 
+Rinnegan is a product which analysis sentiments by collecting data from a different number of platforms. so it requires a logo that represents its intentions. it needs to reflect the product message and carry ith that a degree of **professionalism and formality**. The logo needs to be **simple yet memorable** and it needs to **stand the test of time** within the sector. 
