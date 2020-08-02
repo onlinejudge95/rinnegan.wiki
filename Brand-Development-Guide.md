@@ -20,7 +20,7 @@ Let's get started
 1. [Logotype](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logotype)
 1. [Color Palette](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-palette)
     1. [Moodboards](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#moodboards)
-1. [B/w Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#B/w-Mark)
+1. [B/w Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-mark)
 1. Color Mark
 1. Secondary Mark
 1. Image Style
