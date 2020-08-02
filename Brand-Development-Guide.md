@@ -168,3 +168,7 @@ we have decided our color palette and applied it to our Logotype, no it's time t
 # B/w Mark
 
 The logo design process is a combination of investigation, strategic thinking, and design excellence. enough of the talk, we are already behind the time schedule so let's get started.
+
+**Objective**
+
+Rinnegan is a product which analysis sentiments by collecting data from different number of platforms. so it requires a logo that represents its intentions. it needs to reflect the product message and carry ith that a degree of professionalism and formality. The logo needs to be simple yet memorable and it needs to stand the test of time within the sector. 
