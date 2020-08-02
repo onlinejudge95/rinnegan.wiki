@@ -10,6 +10,7 @@
     * [Color Palette](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-palette)
        * [Moodboards](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#moodboards)
     * [B/w Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-mark)
+       * [The Brief](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#the-brief)
     * Color Mark
     * Secondary Mark
     * Image Style
