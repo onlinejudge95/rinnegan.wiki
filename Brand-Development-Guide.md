@@ -210,4 +210,8 @@ The concept is that three pillars (bars) of the logo will represent three social
 
 ## Color Final Logo
 
-![Color FInal Logo](https://i.ibb.co/bNf9sdq/colorfinal.png)
+![Color Final Logo](https://i.ibb.co/bNf9sdq/colorfinal.png)
+
+**Inverse**
+
+![Inverse](https://i.ibb.co/KW70GtF/negative-Logo.png)
