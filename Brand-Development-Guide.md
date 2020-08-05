@@ -23,11 +23,14 @@ Let's get started
 1. [B/w Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-mark)
     1. [The Brief](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#the-brief)
     1. [Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
-1. Color Mark
-1. Secondary Mark
-1. Image Style
-1. Modular System
-1. Brand Applications
+    1. [B/W Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-final-logo)
+1. [Color Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+    1. [Color Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-logo-exploration)
+    1. [Color Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-final-logo)
+1. [Secondary Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+1. [Image Style](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+1. [Modular System](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+1. [Brand Applications](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
 
 ***
 
@@ -191,7 +194,7 @@ I've already highlighted the key points in Brief.
 
 ![Logo Exploration](https://i.ibb.co/ykWf7VW/logoexploration.png)
 
-## Final Logo
+## B/W Final Logo
 
 Choosing the final logo is dependent on the core values of a brand NOT on the product.
 
@@ -205,5 +208,6 @@ The concept is that three pillars (bars) of the logo will represent three social
 
 ![Color Exploration](https://i.ibb.co/9cBb4LZ/colorexploration.png)
 
-## Final Logo Type
+## Color Final Logo
 
+![Color FInal Logo](https://i.ibb.co/bNf9sdq/colorfinal.png)
