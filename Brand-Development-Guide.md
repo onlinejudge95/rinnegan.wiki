@@ -22,6 +22,7 @@ Let's get started
     1. [Moodboards](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#moodboards)
 1. [B/w Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-mark)
     1. [The Brief](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#the-brief)
+    1. [Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
 1. Color Mark
 1. Secondary Mark
 1. Image Style
