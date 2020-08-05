@@ -24,7 +24,7 @@ Let's get started
     1. [The Brief](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#the-brief)
     1. [Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
     1. [B/W Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-final-logo)
-1. [Color Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+1. [Color Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-mark)
     1. [Color Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-logo-exploration)
     1. [Color Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-final-logo)
 1. [Secondary Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
