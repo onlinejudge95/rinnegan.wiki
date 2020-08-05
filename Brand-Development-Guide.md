@@ -199,7 +199,7 @@ Choosing the final logo is dependent on the core values of a brand NOT on the pr
 
 # Color Mark
 
-The concept is that three pillars (bars) of logo will represent three social media websites (1st **Reddit**, 2nd **Twitter**, and 3rd **Facebook**).
+The concept is that three pillars (bars) of the logo will represent three social media websites (1st **Reddit**, 2nd **Twitter**, and 3rd **Facebook**).
 
 ## Color Logo Exploration
 
