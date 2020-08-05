@@ -12,7 +12,10 @@
     * [B/w Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-mark)
        * [The Brief](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#the-brief)
        * [Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
-    * Color Mark
+       * [B/W Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#bw-final-logo)
+    * [Color Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-mark)
+       * [Color Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-logo-exploration)
+       * [Color Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-final-logo)
     * Secondary Mark
     * Image Style
     * Modular System
