@@ -185,9 +185,25 @@ The type of person who we intent will be using our service is going to be **male
 
 The brand message of **Rinnegan** product is a combination of being new entry within the domain sector, **reliable, trustworthy, and somewhat elitist**. **we want to be taken seriously and to stand apart from the rest in all the right ways**. 
 
-
 I've already highlighted the key points in Brief.
 
 ## Logo Exploration
 
 ![Logo Exploration](https://i.ibb.co/ykWf7VW/logoexploration.png)
+
+## Final Logo
+
+Choosing the final logo is dependent on the core values of a brand NOT on the product.
+
+![Final Logo](https://i.ibb.co/Hds13VY/bwlogo.png)
+
+# Color Mark
+
+The concept is that three pillars (bars) of logo will represent three social media websites (1st **Reddit**, 2nd **Twitter**, and 3rd **Facebook**).
+
+## Color Logo Exploration
+
+![Color Exploration](https://i.ibb.co/9cBb4LZ/colorexploration.png)
+
+## Final Logo Type
+
