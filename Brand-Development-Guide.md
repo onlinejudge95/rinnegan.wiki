@@ -186,3 +186,7 @@ The brand message of **Rinnegan** product is a combination of being new entry wi
 
 
 I've already highlighted the key points in Brief.
+
+## Logo Exploration
+
+![Logo Exploration](https://i.ibb.co/ykWf7VW/logoexploration.png)
