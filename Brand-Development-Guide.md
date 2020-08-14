@@ -251,7 +251,7 @@ Now, it's time to decide the secondary type or Tagline for specifically for webs
 3. Smartphone
 4. Letter Head
 
-## 1. Websites 
+## 1. Website
 
 We will first develop User journey on the website, then we will build low fidelity mockups and finally high fidelity mockups.
 
