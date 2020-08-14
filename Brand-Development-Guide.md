@@ -27,8 +27,8 @@ Let's get started
 1. [Color Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-mark)
     1. [Color Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-logo-exploration)
     1. [Color Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-final-logo)
-1. [Secondary Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
-1. [Image Style](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+1. [Secondary Type](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#secondary-type)
+1. [Image Style](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#image-style)
 1. [Modular System](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
 1. [Brand Applications](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
 
@@ -215,3 +215,24 @@ The concept is that three pillars (bars) of the logo will represent three social
 **Inverse**
 
 ![Inverse](https://i.ibb.co/KW70GtF/negative-Logo.png)
+
+# Secondary Type
+
+Now, it's time to decide the secondary type or Tagline for specifically for website and app typeface.
+
+### For Header text
+[Merriweather Sans](https://fonts.google.com/specimen/Merriweather+Sans)
+
+### For Sub-Header text
+[Signika](https://fonts.google.com/specimen/Signika)
+
+### For Body text
+[Overpass](https://fonts.google.com/specimen/Overpass)
+
+![Secondary Type](https://i.ibb.co/CQ32wn5/secondarytype.png)
+
+### Image Style
+
+![Imagiary Style](https://i.ibb.co/b7Fbf5R/imagairy.png)
+
+![Imagiary style ](https://i.ibb.co/3cL1mdx/imagiary1.png)
