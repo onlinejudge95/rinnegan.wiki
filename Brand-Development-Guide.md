@@ -31,6 +31,10 @@ Let's get started
 1. [Image Style](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#image-style)
 1. [Modular System](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#modular-system)
 1. [Brand Applications](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+   1. [Website](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#website)
+   1. [Business Card](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#business-card)
+   1. [Smartphone](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#smartphone)
+   1. [Letter Head](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#letter-head)
 
 ***
 
