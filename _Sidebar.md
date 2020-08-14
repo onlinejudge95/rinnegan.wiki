@@ -16,7 +16,11 @@
     * [Color Mark](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-mark)
        * [Color Logo Exploration](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-logo-exploration)
        * [Color Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-final-logo)
-    * Secondary Mark
-    * Image Style
-    * Modular System
-    * Brand Applications
+    * [Secondary Type](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#secondary-type)
+    * [Image Style](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#image-style)
+    * [Modular System](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#modular-system)
+    * [Brand Applications](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+       * [Website](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#website)
+       * [Business Card](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#business-card)
+       * [Smartphone](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#smartphone)
+       * [Letter Head](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#letter-head)
