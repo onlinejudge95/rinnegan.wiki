@@ -216,6 +216,7 @@ The concept is that three pillars (bars) of the logo will represent three social
 
 ![Inverse](https://i.ibb.co/KW70GtF/negative-Logo.png)
 
+
 # Secondary Type
 
 Now, it's time to decide the secondary type or Tagline for specifically for website and app typeface.
@@ -231,10 +232,28 @@ Now, it's time to decide the secondary type or Tagline for specifically for webs
 
 ![Secondary Type](https://i.ibb.co/CQ32wn5/secondarytype.png)
 
+
 # Image Style
 
 ![Imagiary Style](https://i.ibb.co/b7Fbf5R/imagairy.png)
 
 ![Imagiary style ](https://i.ibb.co/3cL1mdx/imagiary1.png)
 
-# modular-system
+
+# Modular System
+
+### The Mark or Icon has multiple roles. it was conceived to look like a magnifying glass is analyzing bar chart. it can be animated on a digital platform to show an animation of magnifying glass moving around and analyzing bar charts, stretching the idea of different platforms, and inconsistency of data.
+
+# Brand Applications
+
+1. Website
+2. Business Cards
+3. Smartphone
+4. Letter Head
+
+## 1. Websites 
+
+We will first develop User journey on the website, then we will build low fidelity mockups and finally high fidelity mockups.
+
+### User Journey
+
