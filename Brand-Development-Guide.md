@@ -246,7 +246,7 @@ Now, it's time to decide the secondary type or Tagline for specifically for webs
 
 # Modular System
 
-### The Mark or Icon has multiple roles. it was conceived to look like a magnifying glass is analyzing bar chart. it can be animated on a digital platform to show an animation of magnifying glass moving around and analyzing bar charts, stretching the idea of different platforms, and inconsistency of data.
+The Mark or Icon has multiple roles. it was conceived to look like a magnifying glass is analyzing bar chart. it can be animated on a digital platform to show an animation of magnifying glass moving around and analyzing bar charts, stretching the idea of different platforms, and inconsistency of data.
 
 # Brand Applications
 
