@@ -29,7 +29,7 @@ Let's get started
     1. [Color Final Logo](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#color-final-logo)
 1. [Secondary Type](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#secondary-type)
 1. [Image Style](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#image-style)
-1. [Modular System](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
+1. [Modular System](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#modular-system)
 1. [Brand Applications](https://github.com/onlinejudge95/rinnegan/wiki/Brand-Development-Guide/#logo-exploration)
 
 ***
@@ -231,8 +231,10 @@ Now, it's time to decide the secondary type or Tagline for specifically for webs
 
 ![Secondary Type](https://i.ibb.co/CQ32wn5/secondarytype.png)
 
-### Image Style
+# Image Style
 
 ![Imagiary Style](https://i.ibb.co/b7Fbf5R/imagairy.png)
 
 ![Imagiary style ](https://i.ibb.co/3cL1mdx/imagiary1.png)
+
+# modular-system
