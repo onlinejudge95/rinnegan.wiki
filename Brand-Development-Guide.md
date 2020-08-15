@@ -261,3 +261,6 @@ We will first develop User journey on the website, then we will build low fideli
 
 ### User Journey
 
+## User Story
+
+![userStory](https://i.ibb.co/MgFs8xb/user-Story.png)
