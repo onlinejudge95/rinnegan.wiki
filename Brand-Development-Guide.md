@@ -176,7 +176,7 @@ we have decided our color palette and applied it to our Logotype, now it's time 
 
 # B/w Mark
 
-The logo design process is a combination of investigation, strategic thinking, and design excellence. enough of the talk, we are already behind the time schedule so let's get started.
+The logo design process is a combination of investigation, strategic thinking, and design excellence. enough of the talk, we are already behind the schedule so let's get started.
 
 ## The Brief
 
@@ -260,7 +260,78 @@ The Mark or Icon has multiple roles. it was conceived to look like a magnifying 
 We will first develop User journey on the website, then we will build low fidelity mockups and finally high fidelity mockups.
 To effectively identify the user journey, we first have to visualize our user.
 
+Meet **David Miller**.
+
 ### User Story
 
 ![userStory](https://i.ibb.co/P4Z4tHY/user-Story.png)
 
+### User Journey
+
+So, Let's discuss two scenarios.
+1. When David visits Rinnegan for the first time.
+1. When David returned to Rinnegan again.
+
+> There can be more scenarios but for the sake of simplicity, we will be sticking on these two use cases.
+
+Before drawing anything I figure a few things out. I write a simple list that I can refer back to. And I always look at four distinct prompts: 
+
+**1. Our goals**
+**1. User Goals**
+**1. Questions to answer**
+**1. Emotions to invoke**
+
+I jot down three or four bullet points for each. This doesn't have to be fancy, especially if this is our first pass at the page. The first pass is always going to be an educated guess. As people interact with the page, we can always improve it.  
+
+Once I have everything mapped out, I start sketching out a basic wireframe. What comes first should always the overlapping goals of the site owners and the users. 
+
+In this case, that intersecting goal is to Search the keyword. So I want to prioritize the Search action. 
+
+I also want to make sure there's an easy-to-read summary for those of you who don't like to read stuff. **I know you're out there.** 
+
+Once that first goal is accomplished, I start filling in content that will handle secondary goals. In our case, we want to educate users on what the Search is, and answer all of the user's potential questions. 
+
+It's also helpful to keep in mind what kind of assets you have at your disposal. 
+
+There are a few common symbols that I use during wireframing. Big headers are usually written out if I can brainstorm a catchy title. Narrow boxes are smaller headers. Text is usually a group of lines. Videos are represented with little play icons inboxes. Images are usually a box with an X in it. Buttons are squares with text in them. You guys get the idea. You can kinda see the website come together as I sketch. 
+
+Once I've got all the content mapped out on the page, I go back and make sure that all of the goals and questions have been answered. I start checking things off and labeling these sections. 
+
+### 1) New User
+
+1. David opens the website.
+1. David registers himself on the website.
+1. David gets a small walkthrough.
+1. David Search the keyword.
+1. David Logout the session.  
+
+### 2) Returned User
+
+1. David opens the website.
+1. David login himself.
+1. David saw the previous search result.
+1. David Logout the session.
+
+Let's decide our prompts first.
+
+**1. Our goals**
+* Get Users/Conversions.
+* Educate user about service
+* DO NOT BE SCAMMY 
+
+**2. User Goals**
+* Get something for free
+* Figure out what this is.
+* see, if they will get scammed 
+
+**3. Questions to answer**
+* what do they get?
+* why do they need this?
+* when they'll get this?
+* who can use this?
+* what is the pricing?
+
+**4. Emotions to invoke**
+* Assurance
+* Relief
+* Confidence
