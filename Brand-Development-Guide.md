@@ -335,3 +335,7 @@ Let's decide our prompts first.
 * Assurance
 * Relief
 * Confidence
+
+I'll be using Figma for Li-fi and Hi-fi mockups.
+let's get started.
+
