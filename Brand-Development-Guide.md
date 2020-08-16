@@ -339,3 +339,5 @@ Let's decide our prompts first.
 I'll be using Figma for Li-fi and Hi-fi mockups.
 let's get started.
 
+Low Fidelity design can be viewed by clicking this [Link](https://www.figma.com/file/KKZyBkhBuQyej6TJaaNr1V/Rinnegan-LIFI?node-id=0%3A1).
+
