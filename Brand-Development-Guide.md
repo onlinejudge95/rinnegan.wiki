@@ -258,9 +258,9 @@ The Mark or Icon has multiple roles. it was conceived to look like a magnifying 
 ## 1. Website
 
 We will first develop User journey on the website, then we will build low fidelity mockups and finally high fidelity mockups.
+To effectively identify the user journey, we first have to visualize our user.
 
-### User Journey
+### User Story
 
-## User Story
+![userStory](https://i.ibb.co/P4Z4tHY/user-Story.png)
 
-![userStory](https://i.ibb.co/MgFs8xb/user-Story.png)
