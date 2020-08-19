@@ -341,3 +341,8 @@ let's get started.
 
 Low Fidelity design can be viewed by clicking this [Link](https://www.figma.com/file/KKZyBkhBuQyej6TJaaNr1V/Rinnegan-LIFI?node-id=0%3A1).
 
+you can find High fidelity design in this [Link](https://www.figma.com/file/KKZyBkhBuQyej6TJaaNr1V/Rinnegan-LIFI?node-id=0%3A1).
+
+now, I m going to start developing a website using HTML5 css3 (sass) and bootstrap 5.
+
+so for continuing reading about how I develop high quality TDD websites. refer to docs of frontend.
