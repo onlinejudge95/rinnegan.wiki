@@ -344,24 +344,45 @@ Low Fidelity design can be viewed by clicking this [Link](https://www.figma.com/
 you can find High fidelity design in this [Link](https://www.figma.com/file/KKZyBkhBuQyej6TJaaNr1V/Rinnegan-LIFI?node-id=0%3A1).
 
 **Landing Page**
+
+***
+
 ![landing page](https://i.ibb.co/s5L0XPd/Landing-Page.png)
 
 **Sign Up**
+
+***
+
 ![Signup](https://i.ibb.co/RNwcqtR/Sign-Up.png)
 
 **Log In**
+
+***
+
 ![login](https://i.ibb.co/c6D662T/Log-In.png)
 
 **Dashboard**
+
+***
+
 ![dashboard](https://i.ibb.co/jHxYcq0/Dashboard.png)
 
 **Dashboard navigation off**
+
+***
+
 ![Dashboard nav off](https://i.ibb.co/bgYJp7y/Dashboard-nav-Off.png)
 
 **Task History**
+
+***
+
 ![task history](https://i.ibb.co/pb842sy/Task-History.png)
 
 **Settings**
+
+***
+
 ![settings](https://i.ibb.co/jJjpDf8/Settings.png)
 
 now, I m going to start developing a website using HTML5 css3 (sass) and bootstrap 5.
