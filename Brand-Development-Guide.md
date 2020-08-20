@@ -218,7 +218,7 @@ The concept is that three pillars (bars) of the logo will represent three social
 
 **Inverse**
 
-![Inverse](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/negative-Logo.png)
+![Inverse](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/negativeLogo.png)
 
 
 # Secondary Type
@@ -264,7 +264,7 @@ Meet **David Miller**.
 
 ### User Story
 
-![userStory](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/user-Story.png)
+![userStory](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/userStory.png)
 
 ### User Journey
 
@@ -347,19 +347,19 @@ you can find High fidelity design in this [Link](https://www.figma.com/file/KKZy
 
 ***
 
-![landing page](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Landing-Page.png)
+![landing page](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Landing+Page.png)
 
 **Sign Up**
 
 ***
 
-![Signup](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Sign-Up.png)
+![Signup](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Sign+Up.png)
 
 **Log In**
 
 ***
 
-![login](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Log-In.png)
+![login](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Log+In.png)
 
 **Dashboard**
 
@@ -371,13 +371,13 @@ you can find High fidelity design in this [Link](https://www.figma.com/file/KKZy
 
 ***
 
-![Dashboard nav off](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Dashboard-nav-Off.png)
+![Dashboard nav off](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Dashboard_navOff.png)
 
 **Task History**
 
 ***
 
-![task history](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Task-History.png)
+![task history](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Task+History.png)
 
 **Settings**
 
