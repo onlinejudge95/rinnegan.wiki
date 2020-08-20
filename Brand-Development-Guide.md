@@ -1,4 +1,4 @@
-![LOGO](https://i.ibb.co/Ypj583S/logoandlogotype.png)
+![LOGO](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/logoandlogotype.png)
 
 ## Brand development Guide
 It is a process of creating and strengthening your professional services brand. The Ultimate Small Business Branding Guide. It's the underlying plan of how your brand communicates with its customers. Without a brand strategy, you're making wild guesses and assumptions which lead to brand inconsistencies. Your brand strategy gives your business a spine to build it's branding efforts around.
