@@ -70,26 +70,26 @@ as **Rinnegan** extracts and analyzes information from data and it's done by **m
 List of some typeface families worth considering which fulfills our brand primary goals.
 * [**Tomorrow**](https://fonts.google.com/specimen/Tomorrow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18) 
 
-![Tomorrow typeface](https://i.ibb.co/mv35bqw/Screenshot-from-2020-07-29-22-05-42.png)
+![Tomorrow typeface](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/tomorro.png)
 
-* [Montserrat Alternates](https://fonts.google.com/specimen/Montserrat+Alternates?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
+* [Montserrat Alternates](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/montserrat.png)
 
 ![Montserrat alternates](https://i.ibb.co/gg9z5XM/Screenshot-from-2020-07-29-22-08-26.png)
 
 * [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
 
-![Barlow Semi Condensed](https://i.ibb.co/pJZn11n/barlo-semi.png)
+![Barlow Semi Condensed](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/barlo+semi.png)
 
 * [Barlow](https://fonts.google.com/specimen/Barlow?preview.text=Rinnegan&preview.text_type=custom&category=Sans+Serif&stylecount=18)
 
-![Barlow](https://i.ibb.co/VBc0ncL/barlo.png)
+![Barlow](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/barlo.png)
 
 ## Typographic forms
 
 **Tomorrow** typeface family is Designed by Tony de Marco, Monica Rizzolli and it consists of 18 styles which is great.
 one thing I want to point out is that this typeface is lacking in **sensation** feeling so we will explore its styles now.
 
-![Tomorrow Typeface Style](https://i.ibb.co/Xb5nFCK/typefacestyle.png)
+![Tomorrow Typeface Style](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/typefacestyle.png)
 
 Now, it's time to explore the above styles for finding the correct **sensation** feeling we want.
  
@@ -97,7 +97,7 @@ Now, it's time to explore the above styles for finding the correct **sensation**
 
 Let's reconsider our goals, we want a font that can show our brand **reliability**, **machine**, **modern**, and **analytics** nature. For reliability, we will consider fonts that have __weight__ in them. For machine, Tomorrow family already has __machine__ aesthetic. for modern, it's already __sans-serif__ and for analytics, we will consider __italic__ nature because it shows **progress**. so, our final candidate will be **semi-bold** and **medium** italic font respectively. 
 
-![Tomorrow medium and semi-bold italic font](https://i.ibb.co/Km681DQ/semiandmediumitalic.png)
+![Tomorrow medium and semi-bold italic font](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/semiandmediumitalic.png)
 
 > I have put space between individual characters for better visualization.
 
@@ -109,7 +109,7 @@ Semi-bold italic tomorrow font is the only font that fulfills our goals.
 
 In this section, we will play with the nature of the selected font by changing its anatomy.
 
-![Exploration](https://i.ibb.co/k8HWm7H/exploration.png)
+![Exploration](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/exploration.png)
 
 > When your service name is big, going with a simple style is recommended.
 
@@ -117,7 +117,7 @@ In this section, we will play with the nature of the selected font by changing i
 
 The primary goal of any LogoType is readability. so, we will present our selected logo in different formats.
 
-![LogoType](https://i.ibb.co/9gkVp4X/logotypes.png)
+![LogoType](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/logotypes.png)
 
 # Color Palette
 
@@ -138,39 +138,39 @@ we will be creating mood boards for light and strong feelings by filtering image
 
 A mood board is a type of visual presentation or a collage consisting of images, text, and samples of objects in a composition. It can be based upon a set topic or can be any material chosen at random. A mood board can be used to convey a general idea or feeling about a particular topic.
 
-![Lightmood](https://i.ibb.co/GQtGjv1/lightmood.png)
+![Lightmood](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/lightmood.png)
 
 **Light palette**
 
-![Light Blue Palette](https://i.ibb.co/NKHMD4N/lightbluepalette.png)
+![Light Blue Palette](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/lightbluepalette.png)
 
 **Dark palette**
 
-![Dark Blue palette](https://i.ibb.co/WsszFn0/darkbluepalette.png)
+![Dark Blue palette](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/darkbluepalette.png)
 
-![Orange Moodboard](https://i.ibb.co/Kh1dh8q/orangemoodboard.png)
+![Orange Moodboard](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/orangemoodboard.png)
 
 **Light palette**
 
-![Light Orange Palette](https://i.ibb.co/xDt4gnn/g1162.png)
+![Light Orange Palette](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/g1162.png)
 
 **Dark palette**
 
-![Dark Orange palette](https://i.ibb.co/yFTRDMJ/g1170.png)
+![Dark Orange palette](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/g1170.png)
 
-![purple moodboard](https://i.ibb.co/F557bk7/purplemoodboard.png)
+![purple moodboard](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/purplemoodboard.png)
 
 **Light palette**
 
-![Light Purple Palette](https://i.ibb.co/QmmhB57/g1191.png)
+![Light Purple Palette](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/g1191.png)
 
 **Dark palette**
 
-![Dark Purple palette](https://i.ibb.co/3CqqWgB/g1198.png)
+![Dark Purple palette](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/g1198.png)
 
 **Rinnegan**
 
-![rinnegan in color palette](https://i.ibb.co/0QZRFNf/colorpalette.png)
+![rinnegan in color palette](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/colorpalette.png)
 
 we have decided our color palette and applied it to our Logotype, now it's time to start exploring Icon for _Rinnegan_.
 
@@ -196,13 +196,13 @@ I've already highlighted the key points in Brief.
 
 ## Logo Exploration
 
-![Logo Exploration](https://i.ibb.co/ykWf7VW/logoexploration.png)
+![Logo Exploration](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/logoexploration.png)
 
 ## B/W Final Logo
 
 Choosing the final logo is dependent on the core values of a brand NOT on the product.
 
-![Final Logo](https://i.ibb.co/Hds13VY/bwlogo.png)
+![Final Logo](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/bwlogo.png)
 
 # Color Mark
 
@@ -210,15 +210,15 @@ The concept is that three pillars (bars) of the logo will represent three social
 
 ## Color Logo Exploration
 
-![Color Exploration](https://i.ibb.co/9cBb4LZ/colorexploration.png)
+![Color Exploration](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/colorexploration.png)
 
 ## Color Final Logo
 
-![Color Final Logo](https://i.ibb.co/bNf9sdq/colorfinal.png)
+![Color Final Logo](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/colorfinal.png)
 
 **Inverse**
 
-![Inverse](https://i.ibb.co/KW70GtF/negative-Logo.png)
+![Inverse](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/negative-Logo.png)
 
 
 # Secondary Type
@@ -234,14 +234,14 @@ Now, it's time to decide the secondary type or Tagline for specifically for webs
 ### For Body text
 [Overpass](https://fonts.google.com/specimen/Overpass)
 
-![Secondary Type](https://i.ibb.co/CQ32wn5/secondarytype.png)
+![Secondary Type](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/secondarytype.png)
 
 
 # Image Style
 
-![Imagiary Style](https://i.ibb.co/b7Fbf5R/imagairy.png)
+![Imagiary Style](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/imagairy.png)
 
-![Imagiary style ](https://i.ibb.co/3cL1mdx/imagiary1.png)
+![Imagiary style ](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/imagiary1.png)
 
 
 # Modular System
@@ -264,7 +264,7 @@ Meet **David Miller**.
 
 ### User Story
 
-![userStory](https://i.ibb.co/P4Z4tHY/user-Story.png)
+![userStory](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/user-Story.png)
 
 ### User Journey
 
@@ -347,43 +347,43 @@ you can find High fidelity design in this [Link](https://www.figma.com/file/KKZy
 
 ***
 
-![landing page](https://i.ibb.co/s5L0XPd/Landing-Page.png)
+![landing page](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Landing-Page.png)
 
 **Sign Up**
 
 ***
 
-![Signup](https://i.ibb.co/RNwcqtR/Sign-Up.png)
+![Signup](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Sign-Up.png)
 
 **Log In**
 
 ***
 
-![login](https://i.ibb.co/c6D662T/Log-In.png)
+![login](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Log-In.png)
 
 **Dashboard**
 
 ***
 
-![dashboard](https://i.ibb.co/jHxYcq0/Dashboard.png)
+![dashboard](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Dashboard.png)
 
 **Dashboard navigation off**
 
 ***
 
-![Dashboard nav off](https://i.ibb.co/bgYJp7y/Dashboard-nav-Off.png)
+![Dashboard nav off](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Dashboard-nav-Off.png)
 
 **Task History**
 
 ***
 
-![task history](https://i.ibb.co/pb842sy/Task-History.png)
+![task history](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Task-History.png)
 
 **Settings**
 
 ***
 
-![settings](https://i.ibb.co/jJjpDf8/Settings.png)
+![settings](https://rinnegan-assets.s3.ap-south-1.amazonaws.com/wiki/Settings.png)
 
 now, I m going to start developing a website using HTML5 css3 (sass) and bootstrap 5.
 
